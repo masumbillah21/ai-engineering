@@ -1,6 +1,17 @@
-# Assignment: Exploratory Data Analysis (EDA) on the Titanic Dataset
+# Assignment: Pandas | NumPy | Metrics
 
-**Gender:** Females had a significantly higher survival rate (~74%) compared to males (~19%).
-**Class:** 1st-class passengers had much higher survival rates than 3rd-class passengers — indicating socioeconomic status played a crucial role.
-**Age:** Younger passengers (especially children) had better chances of survival.
-**Embarkation Port:** Passengers from Cherbourg had a higher survival rate, possibly due to wealthier demographics.
+## Part 3: Classification Evaluation with Confusion Matrix
+
+### Google Colab Link
+
+https://colab.research.google.com/drive/1gQ3Qvd0hX8SE4QqB6It9aFRJ2dU7Lipm?usp=sharing
+
+## Metric Explanations
+
+**Accuracy:** Measures the overall proportion of correctly classified samples.
+
+**Precision:** Indicates how many of the samples predicted as positive are actually positive.
+
+**Recall:** Measures how many of the actual positive samples the model correctly identified.
+
+**F1 Score:** The harmonic mean of Precision and Recall, balancing both metrics into one value.
